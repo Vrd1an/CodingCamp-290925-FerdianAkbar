@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>My To-Do List</h1>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="card">TOTAL <span id="total">0</span></div>
+      <div class="card">SELESAI <span id="done">0</span></div>
+      <div class="card">TERTUNDA <span id="pending">0</span></div>
+      <div class="card">PROGRESS <span id="progress">0%</span></div>
+    </div>
+
+    <!-- Input -->
+    <div class="input-area">
+      <input type="text" id="taskInput" placeholder="Add a task...">
+      <input type="date" id="taskDate">
+      <button id="addBtn">Add</button>
+      <button id="deleteAllBtn">Delete All</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+  </div>
+
+  <!-- Success Modal -->
+  <div id="successModal" class="modal">
+    <div class="modal-content">
+      <p id="modalMessage">Sukses!</p>
+      <button id="closeModal">OK</button>
+    </div>
+  </div>
+
+  <!-- Modal Konfirmasi -->
+<div id="confirmModal" class="modal">
+  <div class="modal-content">
+    <p id="confirmMessage">Yakin ingin menghapus semua task?</p>
+    <div style="margin-top: 10px; display: flex; justify-content: center; gap: 10px;">
+      <button id="confirmYes">Ya</button>
+      <button id="confirmNo">Batal</button>
+    </div>
+  </div>
+</div>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>

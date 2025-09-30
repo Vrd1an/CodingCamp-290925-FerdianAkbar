@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0b0b16;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+
+.container {
+  background: #111122;
+  padding: 25px;
+  border-radius: 14px;
+  width: 750px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #4fc3f7;
+  text-shadow: 0 0 6px rgba(79,195,247,0.5);
+}
+
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: #1c1c2e;
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card span {
+  display: block;
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 6px;
+  color: #4fc3f7;
+}
+
+
+.input-area {
+  display: grid;
+  grid-template-columns: 1fr 180px 90px;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.input-area input,
+.input-area button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+#taskInput {
+  background: #1c1c2e;
+  color: #fff;
+}
+
+#taskDate {
+  background: #1c1c2e;
+  color: #ccc;
+}
+
+#addBtn {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+#addBtn:hover {
+  opacity: 0.8;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+
+.task {
+  background: #1c1c2e;
+  margin: 10px 0;
+  padding: 14px 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: background 0.2s;
+}
+
+.task:hover {
+  background: #22223a;
+}
+
+.task span {
+  flex: 1;
+}
+
+.task.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+  color: #bbb;
+}
+
+.actions button {
+  margin-left: 6px;
+  padding: 7px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.actions .check {
+  background: #4caf50;
+  color: white;
+}
+
+.actions .edit {
+  background: #ffc107;
+  color: black;
+}
+
+.actions .delete {
+  background: #f44336;
+  color: white;
+}
+
+.actions button:hover {
+  opacity: 0.85;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #1c1c2e;
+  padding: 25px 30px;
+  border-radius: 10px;
+  text-align: center;
+  color: #00e676;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0 0 15px rgba(0, 230, 118, 0.6);
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-content button {
+  margin-top: 15px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #00e676;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#confirmModal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+#confirmModal .modal-content {
+  background: #1c1c2e;
+  padding: 25px 30px;
+  border-radius: 10px;
+  text-align: center;
+  color: #00e676;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0 0 15px rgba(0, 230, 118, 0.6);
+  animation: fadeIn 0.3s ease;
+}
+
+#confirmModal button {
+  margin-top: 12px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#confirmYes {
+  background: #00e676;
+  color: #000;
+}
+
+#confirmNo {
+  background: #f44336;
+  color: #fff;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
